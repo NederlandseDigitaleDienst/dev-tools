@@ -1,0 +1,4 @@
+# Written by Herdr into every mod folder
+*.d.ts
+jsconfig.json
+*.error

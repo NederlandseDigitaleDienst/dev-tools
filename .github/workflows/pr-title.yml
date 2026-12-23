@@ -30,6 +30,7 @@ jobs:
           # A tool's folder name, or the repository as a whole.
           scopes: |
             code-guide
+            herdr-pr-reader
             repo
             ci
             deps
