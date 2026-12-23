@@ -1,0 +1,9 @@
+{
+  "name": "herdr-pr-reader",
+  "private": true,
+  "description": "Tests for the mod's plain modules; the mod itself runs inside Herdr and has no dependencies.",
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  }
+}

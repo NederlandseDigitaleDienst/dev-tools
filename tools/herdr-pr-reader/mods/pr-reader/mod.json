@@ -1,0 +1,9 @@
+{
+  "place": "none",
+  "focusable": true,
+  "title": "PR reader",
+  "palette": [
+    { "title": "PR reader: open beside this pane", "command": "pane.split", "args": { "direction": "right", "mod": "pr-reader" }, "words": "github pull request review diff read ask" },
+    { "title": "PR reader: open in a new tab", "command": "tab.new", "args": { "name": "PR", "mod": "pr-reader" }, "words": "github pull request review diff read ask" }
+  ]
+}

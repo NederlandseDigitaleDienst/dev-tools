@@ -44,6 +44,7 @@ description:
     features:
       - Codegids voor een Rust-workspace, gebouwd op rust-analyzer
       - Interactieve aanroepgraaf met paden, lagen en layouts
+      - Paneel voor Herdr om zelf een pull request op GitHub te lezen en de agent ernaast vragen te stellen over gekozen regels
   en:
     shortDescription: >-
       Standalone developer tools, among them a guide to a Rust workspace built
@@ -63,6 +64,7 @@ description:
     features:
       - Code guide for a Rust workspace, built on rust-analyzer
       - Interactive call graph with paths, layers and layouts
+      - Herdr panel for reading a GitHub pull request yourself and asking the agent beside it about selected lines
 
 legal:
   license: EUPL-1.2

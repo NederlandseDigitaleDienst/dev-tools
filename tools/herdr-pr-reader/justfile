@@ -1,0 +1,25 @@
+# herdr-pr-reader: every recipe runs from this folder. See README.md.
+
+mod := "mods/pr-reader"
+
+# List the recipes.
+default:
+    @just --list
+
+# The tests of the plain modules (patch, sources, worktrees); they need Node.js 22, nothing else.
+test:
+    node --test 'test/*.test.js'
+
+# Nothing to compile: check that every file of the mod parses, and that mod.json is JSON.
+build:
+    for file in {{ mod }}/*.js; do node --check "$file" || exit 1; done
+    node -e 'JSON.parse(require("fs").readFileSync(process.argv[1], "utf8"))' {{ mod }}/mod.json
+
+# Herdr's own check of the mod (needs Herdr installed).
+check:
+    herdr-app check {{ mod }}
+
+# Copy the mod into Herdr's mods folder; refuses to overwrite one that is there.
+install:
+    test ! -e "${XDG_CONFIG_HOME:-$HOME/.config}/herdr-app/mods/pr-reader" || { echo "mods/pr-reader exists already; remove it first to reinstall"; exit 1; }
+    cp -r {{ mod }} "${XDG_CONFIG_HOME:-$HOME/.config}/herdr-app/mods/pr-reader"

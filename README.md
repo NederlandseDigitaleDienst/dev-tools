@@ -12,6 +12,7 @@ A tool can be written in any language, and changing one cannot break another.
 | Tool | What it does |
 |------|--------------|
 | [code-guide](tools/code-guide/) | A guide to a Rust workspace: its crates, modules, types and functions, and the calls between them as rust-analyzer resolves them, with an interactive call graph. |
+| [herdr-pr-reader](tools/herdr-pr-reader/) | A [Herdr](https://herdr.dev) panel for reading a GitHub pull request yourself: walk through its diffs, point at lines and ask the agent beside it about them. |
 
 ## Using a tool
 
